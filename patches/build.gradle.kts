@@ -16,8 +16,8 @@ patches {
     about {
         name = "OsmAnd Strava patches"
         description = "Strava heatmap login for OsmAnd"
-        source = "na"
-        author = "na"
+        source = "https://github.com/ursus-lv/osmand-patches"
+        author = "ursus-lv"
         contact = "na"
         website = "na"
         license = "GPLv3"

@@ -1,12 +1,22 @@
 # OsmAnd Strava patches
 
-A patch bundle for use with Morphe. It adds a Strava login screen to OsmAnd and sends the
-resulting cookies with Strava heatmap tile requests.
+OsmAnd patches for use with Morphe. They add a Strava login screen to OsmAnd and send the resulting
+cookies with Strava heatmap tile requests. This is not an official Morphe project, and it is not
+affiliated with OsmAnd or Strava.
+
+<a href="https://morphe.software/add-source?github=ursus-lv/osmand-patches">
+  <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
+</a>
+
+## Patches
+
+<!-- PATCHES_START -->
+<!-- PATCHES_END -->
 
 ## Use
 
-1. In Morphe Desktop or Morphe Manager, add `osmand-strava-1.0.0.mpp` as a patch file and patch OsmAnd
-   with "Strava heatmap login" and "SQLite storage by default".
+1. In Morphe Manager or Morphe Desktop, add https://github.com/ursus-lv/osmand-patches as a patch source,
+   or add the `.mpp` file of a release, and patch OsmAnd with "Strava heatmap login" and "SQLite storage by default".
 2. Install the patched app. If the installed OsmAnd is signed with another key, it has to be uninstalled
    first. Export your OsmAnd data before that.
 3. In OsmAnd, open Menu > Plugins > Strava heatmap and sign in with your Strava email.
@@ -26,7 +36,7 @@ find their places by what rarely changes, and patching stops with an error if on
 
 ## How it works
 
-- `StravaHeatmapPatch.kt` replaces one `getInputStream()` call in OsmAnd's tile downloader adds the
+- `StravaHeatmapPatch.kt` replaces one `getInputStream()` call in OsmAnd's tile downloader, adds the
   login activity to the manifest, and adds the "Strava heatmap" row to the Plugins screen.
 - `PluginsMenu.java` builds that row. It opens the login screen and cannot be switched off like a real plugin.
   If OsmAnd's own row layout is not found, it uses a plain one.
@@ -43,5 +53,7 @@ find their places by what rarely changes, and patching stops with an error if on
 ## Build
 
 Set `ANDROID_HOME`, then run `./gradlew :patches:buildAndroid`. The bundle is written to `patches/build/libs`.
+
+Pushes to `dev` make a pre-release and pushes to `main` a release, if they contain `feat:` or `fix:` commits.
 
 Based on the Morphe patches template. Licensed under GPLv3, see LICENSE and NOTICE.
