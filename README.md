@@ -11,6 +11,13 @@ affiliated with OsmAnd or Strava.
 ## Patches
 
 <!-- PATCHES_START -->
+> **[v1.0.0](https://github.com/ursus-lv/osmand-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**6 patches** across **3 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**OsmAnd**](PATCHES.md#osmand-netosmand) | 2 | `5.4.11` | [`net.osmand`](https://play.google.com/store/apps/details?id=net.osmand) |
+| 2 | [**OsmAnd Nightly**](PATCHES.md#osmand-nightly-netosmanddev) | 2 | — | [`net.osmand.dev`](https://play.google.com/store/apps/details?id=net.osmand.dev) |
+| 3 | [**OsmAnd+**](PATCHES.md#osmand-netosmandplus) | 2 | — | [`net.osmand.plus`](https://play.google.com/store/apps/details?id=net.osmand.plus) |
 <!-- PATCHES_END -->
 
 ## Use
